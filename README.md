@@ -1,17 +1,25 @@
-# <img src="img/safari-icon.png" alt="Alfred Safari Window Workflow" align="center" width="45"/> Safari Control | Alfred Workflow
+<div align="center">
+	<img src="docs/images/icon.png"
+		title="Safari" alt="Safari Icon"
+        width="120"/>
+	<h1>Safari Control | Alfred Workflow</h1>
+	<p>
+		Manage Safari windows, tabs, history, and profiles.
+	</p>
+</div>
 
-Open Safari windows from anywhere, jump into private browsing, switch between profiles, browse your history, and move through tabs instantly, right from Alfred.
+
 
 ## Download
 
 - Available on the Alfred Gallery. [Get it here](https://alfred.app/workflows/vanstrouble/safari-control/).
-- You can also download it directly [from GitHub here](https://github.com/vanstrouble/new-safari-window-alfred-workflow/releases/latest).
+- Download it directly [from GitHub here](https://github.com/vanstrouble/new-safari-window-alfred-workflow/releases/latest).
 
 ## Usage
 
 ### New window (sw)
 
-<img src="img/sw.png" alt="Alfred new Safari window" width="570"/>
+<img src="docs/images/sw.png" alt="Alfred new Safari window" width="570"/>
 
 Opens a new Safari window in the current space.
 
@@ -29,7 +37,7 @@ Opens a new Safari window in the current space.
 
 ### Copy current tab URL (swc)
 
-<img src="img/swc.png" alt="Alfred Safari copy URL" width="570"/>
+<img src="docs/images/swc.png" alt="Alfred Safari copy URL" width="570"/>
 
 Copies the URL of the currently focused Safari tab directly to your clipboard, allowing for quick sharing or referencing.
 
@@ -38,7 +46,7 @@ Copies the URL of the currently focused Safari tab directly to your clipboard, a
 
 ### Open current tab in private mode (stp)
 
-<img src="img/stp.png" alt="Alfred Safari private tab" width="570"/>
+<img src="docs/images/stp.png" alt="Alfred Safari private tab" width="570"/>
 
 Extracts the current tab (the one you are currently viewing) and opens it in a new private browsing window.
 
@@ -47,7 +55,7 @@ Extracts the current tab (the one you are currently viewing) and opens it in a n
 
 ### List Safari tabs (swt)
 
-<img src="img/swt.png" alt="Alfred Safari tabs" width="570"/>
+<img src="docs/images/swt.png" alt="Alfred Safari tabs" width="570"/>
 
 Browse all open Safari tabs and search by title or URL to instantly bring the one you need into focus.
 
@@ -61,7 +69,7 @@ Browse all open Safari tabs and search by title or URL to instantly bring the on
 
 ### List Safari history (shi)
 
-<img src="img/shi.png" alt="Alfred Safari history" width="570"/>
+<img src="docs/images/shi.png" alt="Alfred Safari history" width="570"/>
 
 Browse your recent Safari browsing history and search by title or URL.
 
@@ -73,7 +81,7 @@ Browse your recent Safari browsing history and search by title or URL.
 
 ### Open Safari window profiles (swp)
 
-<img src="img/swp.png" alt="Alfred Safari profiles" width="570"/>
+<img src="docs/images/swp.png" alt="Alfred Safari profiles" width="570"/>
 
 List and open Safari windows using up to 9 profiles (e.g., work, personal, school).
 
