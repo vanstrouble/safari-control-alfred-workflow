@@ -24,7 +24,7 @@ Hold <kbd>⌘</kbd> to open a private window instead.
 
 Copies the URL of the active tab to the clipboard.
 
-![Copy URL tab command](images/swt.png)
+![Copy URL tab command](images/swc.png)
 
 Keyword: `swc`
 
